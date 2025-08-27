@@ -1,0 +1,88 @@
+1. Basic functionality
+
+Prompt user for input (1=Rock, 2=Paper, 3=Scissors).
+
+Computer generates a random choice.
+
+Compare both choices and print the result.
+
+
+Enhancements to the game:
+
+2. Multiple Rounds
+
+    - Let the game run for N rounds.
+
+    - Keep track of scores (user wins, computer wins, draws).
+
+    - Display final winner after all rounds.
+
+3. Input Validation
+
+    - Handle invalid inputs gracefully (e.g., if the user types abc or 5).
+
+    - Maybe give them another chance to enter a correct option.
+
+4. Replay Option
+
+    - Ask if the user wants to play again without restarting the program.
+
+5. User vs. User Mode
+
+    - Instead of always playing against the computer, allow two players to play against each other (using turn-based input).
+
+6. Fancy Output
+
+    - Show ASCII art for Rock, Paper, Scissors.
+
+    Example:
+
+    Rock:     _______
+            ---'   ____)
+                (_____)
+                (_____)
+                (____)
+            ---.__(___)
+
+
+7. Difficulty Levels
+
+    - Easy: Computer picks completely random.
+
+    - Hard: Computer "cheats" (maybe always picks the winning move).
+
+    - Medium: Computer is random most of the time but "learns" from the player’s last move.
+
+8. Statistics
+
+    - Track how many times each choice was made by the user.
+
+    - Calculate win percentage, loss percentage, etc.
+
+9. Command-line Arguments
+
+    - Let the user specify number of rounds via command-line:
+
+    ./rps 5
+    (play best of 5 rounds).
+
+
+10. Modularization
+
+    - Split into multiple functions:
+
+        getUserChoice()
+
+        getComputerChoice()
+
+        determineWinner()
+
+        printResult()
+
+        Good practice for clean code structure.
+
+11. File I/O
+
+    - Save the game history (who chose what, who won) into a text file.
+
+    - Load and display stats across multiple runs.
